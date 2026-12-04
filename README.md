@@ -1,1 +1,1 @@
-https://github.com/Ex2amu/ono-tebe-nado
+https://github.com/Ex2amu/ono-tebe-nado-ad
